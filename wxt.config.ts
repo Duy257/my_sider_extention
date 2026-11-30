@@ -20,7 +20,12 @@ export default defineConfig({
       default_path: "sidepanel.html"
     },
     action: {
-      default_title: "Personal AI Sidebar"
+      default_title: "Personal AI Sidebar",
+      default_icon: {
+        "16": "icon/16.png",
+        "32": "icon/32.png",
+        "48": "icon/48.png"
+      }
     }
   }
 });
